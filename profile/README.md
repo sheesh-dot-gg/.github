@@ -34,14 +34,9 @@
 
 ---
 
-## Ecosystem & Private Projects
+## In the Lab
 
-| Repository | Stack | License | Description | Status |
-|---|---|---|---|---|
-| **`homepage`** | JavaScript | GPL-3.0 | Web hub powering **sheesh.gg** | Private |
-| **`blog`** | HTML | — | Compiled static site deployment | Private |
-| **`loudmouth`** | JavaScript | GPL-3.0 | RSS reader that aggregates your feeds into TTS shows | Private |
-| **`headspace`** | JavaScript | GPL-3.0 | Personal web workspace &amp; creative toolset | Private |
+*Nothing in the lab right now — check back soon.*
 
 ---
 
