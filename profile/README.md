@@ -1,12 +1,7 @@
 <div align="center">
   <h1>🌐 sheesh.gg</h1>
   <p><b>Self-hosted web tools, local-first publishing software &amp; creative web projects.</b></p>
-  <p>
-    Vibe coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a> &nbsp;·&nbsp;
-    <a href="https://sheesh.gg"><b>sheesh.gg</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/sheeshfr-mods"><b>sheeshfr-mods</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/sheeshfr-utilities"><b>sheeshfr-utilities</b></a>
-  </p>
+  <p>Vibe Coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a></p>
 </div>
 
 ---
@@ -47,3 +42,36 @@
 | **`blog`** | HTML | — | Compiled static site deployment | Private |
 | **`loudmouth`** | JavaScript | GPL-3.0 | RSS reader that aggregates your feeds into TTS shows | Private |
 | **`headspace`** | JavaScript | GPL-3.0 | Personal web workspace &amp; creative toolset | Private |
+
+---
+
+## Other Projects
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://sheesh.gg">
+        <img src="https://sheesh.gg/assets/sheesh.png" alt="sheesh.gg Logo" height="64" />
+      </a>
+      <br />
+      <a href="https://sheesh.gg"><b>sheesh.gg</b></a>
+      <p>Main hub, blog &amp; web home for SheeshFr.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sheeshfr-mods">
+        <img src="https://avatars.githubusercontent.com/u/362146797?v=4" alt="SheeshFr's Mods Logo" width="64" height="64" />
+      </a>
+      <br />
+      <a href="https://github.com/sheeshfr-mods"><b>SheeshFr's Mods</b></a>
+      <p>Game mods, QoL overhauls, native PC ports &amp; decompilations.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sheeshfr-utilities">
+        <img src="https://avatars.githubusercontent.com/u/362146968?v=4" alt="SheeshFr's Utilities Logo" width="64" height="64" />
+      </a>
+      <br />
+      <a href="https://github.com/sheeshfr-utilities"><b>SheeshFr's Utilities</b></a>
+      <p>Focused, zero-bloat PC &amp; controller utilities.</p>
+    </td>
+  </tr>
+</table>
