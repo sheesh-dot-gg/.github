@@ -18,8 +18,8 @@
     <td valign="top">
       <h3><a href="https://github.com/sheesh-dot-gg/Cedar">Cedar</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Language-JavaScript-f1e05a?style=flat-square" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+        <img src="https://raw.githubusercontent.com/sheesh-dot-gg/.github/main/profile/badges/lang-js.svg" alt="JavaScript" />
+        <img src="https://raw.githubusercontent.com/sheesh-dot-gg/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
       </p>
       <p>A private, local-first static blogging platform and visual site builder that runs entirely in your browser — pulling the best parts of classic writers into one focused experience.</p>
       <ul>
